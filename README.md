@@ -1,99 +1,108 @@
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:164E63&height=220&section=header&text=Nihal%20Pandey&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Problem%20Solver&descAlignY=60&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:0F172A,100:164E63\&height=220\&section=header\&text=Nihal%20Pandey\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Problem%20Solver\&descAlignY=60\&descSize=16\&animation=fadeIn)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:164E63&height=220&section=header&text=Nihal%20Pandey&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Problem%20Solver&descAlignY=60&descSize=16&animation=fadeIn" />
 
-\<br>
+<br>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=700\&lines=Hi%2C+I)'m+Nihal+Pandey+%F0%9F%91%8B;MERN+Stack+Developer+%F0%9F%92%BB;Building+AI-Powered+Applications+%F0%9F%A4%96;Creating+Scalable+Web+%26+Mobile+Solutions+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Hi%2C+I%27m+Nihal+Pandey;MERN+Stack+Developer;Building+AI-Powered+Applications;Creating+Scalable+Web+and+Mobile+Solutions" />
 
-\<br>\<br>
+<br><br>
 
-\<a href="[https://portfolio-developer-sage.vercel.app/](https://portfolio-developer-sage.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
-\<a href="[https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf](https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf)">
-\<img src="[https://img.shields.io/badge/Resume-Download-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white](https://img.shields.io/badge/Resume-Download-0F766E?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:nihalpandey636\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-DC2626?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="https://portfolio-developer-sage.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-\<br>\<br>
+<a href="https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf">
+<img src="https://img.shields.io/badge/Resume-Download-0F766E?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+</a>
 
-\<img src="[https://komarev.com/ghpvc/?username=Nihal-75&style=flat-square&color=0891B2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Nihal-75\&style=flat-square\&color=0891B2\&label=PROFILE+VIEWS)"/>
+<a href="mailto:nihalpandey636@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\</div>
+<a href="https://github.com/Nihal-75">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Nihal-75&style=flat-square&color=0891B2&label=PROFILE+VIEWS"/>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-\<img align="right" width="280" src="[https://media2.giphy.com/media/HqWU6NTLNLzg2Qf5rH/giphy.gif](https://media2.giphy.com/media/HqWU6NTLNLzg2Qf5rH/giphy.gif)" />
+<img align="right" width="260" src="https://media2.giphy.com/media/HqWU6NTLNLzg2Qf5rH/giphy.gif" />
 
 Hi, I'm **Nihal Pandey**, a Full Stack Developer passionate about building modern, scalable, and intelligent applications.
 
 - 🎓 BCA Graduate
 - 💻 MERN Stack Developer
-- 🤖 Interested in AI Integration & Automation
-- 🌐 Building modern Web Applications
-- 📱 Exploring Android & React Native Development
-- ☁️ Learning Cloud Computing & DevOps
-- 🚀 Passionate about solving real-world problems through technology.
+- ⚛️ React.js & Next.js Developer
+- 🤖 AI Integration & Automation
+- 📱 React Native & Android Development
+- ☁️ Exploring AWS, Docker & DevOps
+- 🔐 JWT Authentication & REST APIs
+- 🚀 Building real-world digital solutions
 
-\<br clear="right"/>
+**My Philosophy:** Learn continuously, build intelligently, and deliver quality software.
+
+<br clear="right"/>
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap\&theme=dark)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=dark" />
+</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,python,java&theme=dark](https://skillicons.dev/icons?i=nodejs,express,python,java\&theme=dark)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java&theme=dark" />
+</p>
 
-### Database & Storage
+### 🗄️ Database & Storage
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgresql&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postgresql\&theme=dark)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql&theme=dark" />
+</p>
 
-### Mobile Development
+### 📱 Mobile Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,android,kotlin&theme=dark](https://skillicons.dev/icons?i=react,android,kotlin\&theme=dark)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=react,android,kotlin&theme=dark" />
+</p>
 
-### Cloud, DevOps & Tools
+### ☁️ Cloud, DevOps & Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=linux,docker,aws,bash,git,github,githubactions,vscode,postman,figma&theme=dark](https://skillicons.dev/icons?i=linux,docker,aws,bash,git,github,githubactions,vscode,postman,figma\&theme=dark)"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=linux,docker,aws,bash,git,github,githubactions,vscode,postman,figma&theme=dark" />
+</p>
 
-### AI & Automation
+### 🤖 AI & Automation
 
-\<p>
-\<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Generative_AI-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Generative_AI-0EA5E9?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge\&logo=n8n\&logoColor=white)"/>
-\</p>
+<p>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-0EA5E9?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🎯 AI Gate Entry QR System
+<h3>🎯 AI Gate Entry QR System</h3>
 
 Smart campus entry and security management system.
 
@@ -101,13 +110,14 @@ Smart campus entry and security management system.
 - OTP Verification
 - Face Recognition Integration
 - Visitor Management
+- Secure Entry Verification
 
-**Tech:** React, Node.js, Express, MongoDB, AI
+**Tech Stack:** MERN, AI, QR Code, REST API
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🍽️ Smart Food Coupon QR System
+<h3>🍽️ Smart Food Coupon QR System</h3>
 
 Digital food coupon management platform.
 
@@ -115,16 +125,17 @@ Digital food coupon management platform.
 - Vendor Scanner
 - Three-Scan Restriction
 - Student Verification
+- Digital Coupon Management
 
-**Tech:** MERN Stack, QR Code, AI Integration
+**Tech Stack:** MERN, QR Code, AI Integration
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### 🎓 College ERP Management System
+<h3>🎓 College ERP Management System</h3>
 
 Complete college administration platform.
 
@@ -133,13 +144,14 @@ Complete college administration platform.
 - Hostel & Library Management
 - Fee Management
 - Excel Data Upload
+- Admin Dashboard
 
-**Tech:** React, Node.js, MongoDB, Tailwind CSS
+**Tech Stack:** React, Node.js, MongoDB, Tailwind CSS
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🩸 Blood Bank Management System
+<h3>🩸 Blood Bank Management System</h3>
 
 Blood donor and inventory management platform.
 
@@ -147,14 +159,17 @@ Blood donor and inventory management platform.
 - Blood Group Management
 - Blood Availability
 - Admin Dashboard
+- Donor Records
 
-**Tech:** MERN Stack, REST API, MongoDB
+**Tech Stack:** MERN Stack, REST API, MongoDB
 
-\</td> \</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### 🏥 Pathology Management System
+<h3>🏥 Pathology Management System</h3>
 
 Digital pathology and diagnostic management platform.
 
@@ -162,13 +177,14 @@ Digital pathology and diagnostic management platform.
 - Test Management
 - Report Management
 - Admin Dashboard
+- Diagnostic Records
 
-**Tech:** React, Node.js, Express, MongoDB
+**Tech Stack:** React, Node.js, Express, MongoDB
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 💼 Job Portal Application
+<h3>💼 Job Portal Application</h3>
 
 Recruitment and job management platform.
 
@@ -178,60 +194,74 @@ Recruitment and job management platform.
 - Interview Scheduling
 - JWT Authentication
 
-**Tech:** MERN Stack, JWT, MongoDB
+**Tech Stack:** MERN Stack, JWT, MongoDB
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Nihal-75?tab=repositories](https://github.com/Nihal-75?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore%20All%20Projects-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Projects-0891B2?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/Nihal-75?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Projects-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Nihal-75&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE](https://github-readme-stats.vercel.app/api?username=Nihal-75\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22D3EE\&icon_color=22D3EE)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nihal-75&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=FFFFFF" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE](https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22D3EE)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=FFFFFF" />
 
-\<br>\<br>
+<br><br>
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=Nihal-75&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE](https://streak-stats.demolab.com?user=Nihal-75\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=22D3EE\&fire=22D3EE\&currStreakLabel=22D3EE)"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=Nihal-75&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
 
-\<br>\<br>
+<br><br>
 
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75\&bg_color=0D1117\&color=22D3EE\&line=0891B2\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=GitHub%20Contribution%20Activity)"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" />
 
-\</div>
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Nihal-75&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Nihal-75](https://github.com/Nihal-75)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Nihal-75">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="mailto\:nihalpandey636\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="mailto:nihalpandey636@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<a href="[https://portfolio-developer-sage.vercel.app/](https://portfolio-developer-sage.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
+<a href="https://portfolio-developer-sage.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-\<br>\<br>
+<br><br>
 
-### 💡 "Turning Ideas Into Intelligent Digital Solutions."
+### 💡 Turning Ideas Into Intelligent Digital Solutions.
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:0F172A,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:164E63,50:0F172A,100:020617\&height=120\&section=footer)"/>
+<br>
 
-\</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:0F172A,100:020617&height=120&section=footer" />
+
+</div>
