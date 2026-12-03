@@ -1,35 +1,39 @@
 <!-- =========================================================
      NIHAL PANDEY - AI & NEURAL CYBER GITHUB PROFILE
-     FULL STACK | AI INTEGRATION | DEVOPS | ANDROID
+     100% SELF-CONTAINED (NO LOCAL ASSETS REQUIRED)
 ========================================================== -->
 
 <div align="center">
 
-<!-- CUSTOM ANIMATED AI NEURAL HUD BANNER -->
-<img width="100%" src="./assets/hero-ai.svg" alt="Nihal Pandey - AI Neural Profile Banner"/>
-
-<br/><br/>
-
-<!-- QUICK ACTION HUD -->
-<a href="https://portfolio-developer-sage.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_APP-8B5CF6?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=050814" alt="Portfolio"/>
-</a>
-<a href="https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf">
-  <img src="https://img.shields.io/badge/RESUME-ACCESS_PDF-00F0FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=00F0FF&labelColor=050814" alt="Resume"/>
-</a>
-<a href="mailto:nihalpandey636@gmail.com">
-  <img src="https://img.shields.io/badge/CONNECT-EMAIL_ME-00F0FF?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=050814" alt="Email"/>
-</a>
-<a href="https://github.com/Nihal-75">
-  <img src="https://img.shields.io/badge/GITHUB-FOLLOW-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=050814" alt="GitHub"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=Nihal-75&style=for-the-badge&color=00F0FF&label=NEURAL+SIGNALS&labelColor=050814" alt="Profile Views"/>
-
-</div>
+<!-- AI NEURAL HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:030712,45:0F172A,100:1E1B4B&text=NIHAL%20PANDEY&fontSize=56&fontColor=F8FAFC&stroke=00F0FF&strokeWidth=2&animation=fadeIn&fontAlignY=48&desc=AI-DRIVEN%20FULL%20STACK%20%E2%80%A2%20DEVOPS%20%E2%80%A2%20ANDROID%20ENGINEER&descSize=14&descAlignY=69&descColor=00F0FF" alt="Nihal Pandey AI Banner"/>
 
 <br/>
 
-<img width="100%" src="./assets/neural-divider.svg" alt="Neural Divider"/>
+<!-- TERMINAL TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=720&lines=%3E+initializing+nihal_pandey.ai+...+%5BOK%5D;%3E+stack%3A+MERN+%7C+Next.js+%7C+AI+Integration+%7C+Docker+%7C+AWS;%3E+mission%3A+Building+Intelligent%2C+Scalable+%26+Automated+Systems" alt="AI Terminal Typing"/>
+
+<br/><br/>
+
+<!-- SYSTEM STATUS & QUICK ACCESS HUD -->
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F0FF?style=for-the-badge&labelColor=030712" alt="System Online"/>
+<a href="https://portfolio-developer-sage.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_APP-8B5CF6?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=030712" alt="Portfolio"/>
+</a>
+<a href="https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf">
+  <img src="https://img.shields.io/badge/RESUME-ACCESS_PDF-00F0FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=00F0FF&labelColor=030712" alt="Resume"/>
+</a>
+<a href="mailto:nihalpandey636@gmail.com">
+  <img src="https://img.shields.io/badge/CONNECT-EMAIL_ME-00F0FF?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=030712" alt="Email"/>
+</a>
+<a href="https://github.com/Nihal-75">
+  <img src="https://img.shields.io/badge/GITHUB-FOLLOW-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=030712" alt="GitHub"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Nihal-75&style=for-the-badge&color=00F0FF&label=NEURAL+SIGNALS&labelColor=030712" alt="Profile Views"/>
+
+</div>
+
+---
 
 ## 🧠 `01 // NEURAL PROFILE`
 
@@ -62,7 +66,7 @@ telemetry:
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MODE-AI_%2B_ENGINEERING-050814?style=for-the-badge&logo=probot&logoColor=00F0FF" alt="AI Mode"/>
+<img src="https://img.shields.io/badge/MODE-AI_%2B_ENGINEERING-030712?style=for-the-badge&logo=probot&logoColor=00F0FF" alt="AI Mode"/>
 
 </td>
 </tr>
@@ -70,14 +74,25 @@ telemetry:
 
 <br/>
 
-<!-- ANIMATED AI ENGINEERING PIPELINE -->
 <div align="center">
-  <img width="100%" src="./assets/ai-pipeline.svg" alt="AI Engineering Pipeline"/>
-</div>
+
+**⚡ NEURAL ENGINEERING PIPELINE**
 
 <br/>
 
-<img width="100%" src="./assets/neural-divider.svg" alt="Neural Divider"/>
+<img src="https://img.shields.io/badge/01_DESIGN-System_%26_UI-030712?style=for-the-badge&labelColor=00F0FF" alt="Design"/>
+<img src="https://img.shields.io/badge/%E2%86%92-030712?style=for-the-badge" alt="arrow"/>
+<img src="https://img.shields.io/badge/02_DEVELOP-MERN_%26_APIs-030712?style=for-the-badge&labelColor=38BDF8" alt="Develop"/>
+<img src="https://img.shields.io/badge/%E2%86%92-030712?style=for-the-badge" alt="arrow"/>
+<img src="https://img.shields.io/badge/03_INTELLIGENCE-AI_%26_Automation-1E1B4B?style=for-the-badge&labelColor=8B5CF6" alt="AI"/>
+<img src="https://img.shields.io/badge/%E2%86%92-030712?style=for-the-badge" alt="arrow"/>
+<img src="https://img.shields.io/badge/04_MOBILE-Android_Edge-030712?style=for-the-badge&labelColor=A78BFA" alt="Mobile"/>
+<img src="https://img.shields.io/badge/%E2%86%92-030712?style=for-the-badge" alt="arrow"/>
+<img src="https://img.shields.io/badge/05_DEPLOY-Docker_%26_AWS-030712?style=for-the-badge&labelColor=00F0FF" alt="Deploy"/>
+
+</div>
+
+---
 
 ## ⚡ `02 // COMPUTE & TECH MATRIX`
 
@@ -94,9 +109,7 @@ telemetry:
 
 </div>
 
-<br/>
-
-<img width="100%" src="./assets/neural-divider.svg" alt="Neural Divider"/>
+---
 
 ## 🛰️ `03 // DEPLOYED AI & SOFTWARE SYSTEMS`
 
@@ -159,30 +172,28 @@ Recruitment platform connecting candidates and hiring teams.
 
 <div align="center">
   <a href="https://github.com/Nihal-75?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_SYSTEMS-00F0FF?style=for-the-badge&logo=github&logoColor=050814" alt="All Repositories"/>
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_SYSTEMS-00F0FF?style=for-the-badge&logo=github&logoColor=030712" alt="All Repositories"/>
   </a>
 </div>
 
-<br/>
-
-<img width="100%" src="./assets/neural-divider.svg" alt="Neural Divider"/>
+---
 
 ## 📡 `04 // LIVE TELEMETRY & GITHUB METRICS`
 
 <div align="center">
 
 <p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nihal-75&show_icons=true&hide_border=true&title_color=00F0FF&icon_color=8B5CF6&text_color=E2E8F0&bg_color=050814" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75&layout=compact&hide_border=true&title_color=00F0FF&text_color=E2E8F0&bg_color=050814" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nihal-75&show_icons=true&hide_border=true&title_color=00F0FF&icon_color=8B5CF6&text_color=E2E8F0&bg_color=030712" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75&layout=compact&hide_border=true&title_color=00F0FF&text_color=E2E8F0&bg_color=030712" alt="Top Languages"/>
 </p>
 
 <p>
-  <img width="68%" src="https://streak-stats.demolab.com/?user=Nihal-75&hide_border=true&background=050814&ring=00F0FF&fire=8B5CF6&currStreakLabel=00F0FF&sideLabels=E2E8F0&currStreakNum=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
+  <img width="68%" src="https://streak-stats.demolab.com/?user=Nihal-75&hide_border=true&background=030712&ring=00F0FF&fire=8B5CF6&currStreakLabel=00F0FF&sideLabels=E2E8F0&currStreakNum=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
 </p>
 
 <br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75&bg_color=050814&color=00F0FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=NEURAL%20CONTRIBUTION%20STREAM" alt="Contribution Activity Graph"/>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75&bg_color=030712&color=00F0FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=NEURAL%20CONTRIBUTION%20STREAM" alt="Contribution Activity Graph"/>
 
 <br/><br/>
 
@@ -190,9 +201,7 @@ Recruitment platform connecting candidates and hiring teams.
 
 </div>
 
-<br/>
-
-<img width="100%" src="./assets/neural-divider.svg" alt="Neural Divider"/>
+---
 
 <div align="center">
 
@@ -206,7 +215,7 @@ $ connect --target nihal-pandey --topics "AI Systems, Full Stack, DevOps, Androi
 <br/>
 
 <a href="mailto:nihalpandey636@gmail.com">
-  <img src="https://img.shields.io/badge/PING_EMAIL-00F0FF?style=for-the-badge&logo=gmail&logoColor=050814" alt="Email Me"/>
+  <img src="https://img.shields.io/badge/PING_EMAIL-00F0FF?style=for-the-badge&logo=gmail&logoColor=030712" alt="Email Me"/>
 </a>
 <a href="https://portfolio-developer-sage.vercel.app/">
   <img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/>
@@ -215,7 +224,11 @@ $ connect --target nihal-pandey --topics "AI Systems, Full Stack, DevOps, Androi
   <img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=00F0FF" alt="GitHub"/>
 </a>
 <a href="https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf">
-  <img src="https://img.shields.io/badge/RESUME-050814?style=for-the-badge&logo=adobeacrobatreader&logoColor=00F0FF" alt="Resume"/>
+  <img src="https://img.shields.io/badge/RESUME-030712?style=for-the-badge&logo=adobeacrobatreader&logoColor=00F0FF" alt="Resume"/>
 </a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:1E1B4B,100:00F0FF&height=115&section=footer" alt="Footer Banner"/>
 
 </div>
