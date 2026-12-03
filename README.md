@@ -1,81 +1,101 @@
-<!-- ==========================================
-     NIHAl PANDEY - PREMIUM GITHUB PROFILE
-     FULL STACK | DEVOPS | ANDROID
-=========================================== -->
+<!-- =====================================================
+     NIHAl PANDEY | PREMIUM GITHUB PROFILE
+     MODERN DEVELOPER PORTFOLIO
+===================================================== -->
 
 <div align="center">
 
-<!-- HERO BANNER -->
+<!-- HERO SECTION -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=360&text=NIHAL%20PANDEY&fontSize=58&fontColor=FFFFFF&color=0:050816,45:102A43,100:071A3A&stroke=00D9FF&strokeWidth=2&animation=fadeIn&fontAlignY=54&desc=FULL%20STACK%20DEVELOPER%20%7C%20DEVOPS%20ENGINEER%20%7C%20ANDROID%20DEVELOPER&descSize=14&descAlignY=73"/>
+<img width="100%" height="250"
+src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,40:0F172A,75:164E63,100:312E81&text=NIHAL%20PANDEY&fontSize=65&fontColor=FFFFFF&fontAlignY=48&stroke=00E5FF&strokeWidth=2&animation=fadeIn&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20INTEGRATION%20%7C%20MOBILE%20DEVELOPMENT&descSize=13&descAlignY=72"/>
 
 <br/>
 
+<!-- SOCIAL BADGES -->
+
 <a href="https://github.com/Nihal-75">
-<img src="https://img.shields.io/badge/GitHub-Nihal--75-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=00E5FF"/>
 </a>
 
 <a href="mailto:nihalpandey636@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+<img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 
 <a href="https://portfolio-developer-sage.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/>
 </a>
 
 <a href="https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf">
-<img src="https://img.shields.io/badge/Resume-View-0D1117?style=for-the-badge&logo=adobeacrobatreader&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Resume-Download-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=00E5FF"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Web%2C+Mobile+%26+Cloud+Solutions;Full+Stack+Developer;DevOps+%26+Cloud+Engineering;Android+Application+Developer"/>
+<!-- ANIMATED TEXT -->
 
-### ✦ CODE • CREATE • DEPLOY • INNOVATE ✦
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Nihal+Pandey+%F0%9F%91%8B;MERN+Stack+Developer+%F0%9F%92%BB;Building+Scalable+Web+Applications+%F0%9F%9A%80;AI+Integration+%26+Automation+%F0%9F%A4%96;Exploring+React+Native+%26+Cloud+Technologies+%E2%98%81%EF%B8%8F"/>
+
+<br/>
+
+### `DESIGN` ✦ `DEVELOP` ✦ `INNOVATE` ✦ `DEPLOY`
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Nihal-75&style=for-the-badge&color=0891B2&label=PROFILE+VISITORS"/>
 
 </div>
 
 ---
 
-## 👨‍💻 01. WHO AM I?
+<!-- ABOUT ME -->
+
+<h2 align="center">◈ ABOUT ME ◈</h2>
 
 <table>
 <tr>
 <td width="65%" valign="top">
 
-### Hi, I'm Nihal Pandey! 👋
+### Hey there! I'm Nihal Pandey 👋
 
-**Full Stack Developer | DevOps Engineer | Android Developer**
+I'm a **BCA Graduate & MERN Stack Developer** passionate about building modern, scalable and user-friendly applications.
 
-I'm a BCA graduate and passionate software developer focused on building modern web applications, scalable backend systems, mobile experiences and reliable deployment workflows.
+I enjoy transforming ideas into real-world products using modern web technologies, backend development and AI-powered solutions.
 
-I enjoy working across the complete software development lifecycle — from designing user interfaces and developing APIs to managing databases and deploying applications.
+My development journey focuses on creating complete applications — from frontend interfaces and backend APIs to database management and deployment.
 
-**My Expertise:**
+**💡 What I Work With**
 
-- 💻 Full Stack Web Development (MERN)
-- 📱 Android & Cross-Platform Development
-- ☁️ DevOps & Cloud Engineering
-- 🐳 Linux, Docker & CI/CD
+- 💻 Full Stack Web Development
+- ⚛️ React.js & Modern Frontend
+- 🟢 Node.js & Express.js
+- 🍃 MongoDB & MySQL
 - 🤖 AI Integration & Automation
-- 🗄️ Database Design & Management
-- ⚡ REST API Development
+- 📱 React Native Development
+- ☁️ Cloud & DevOps Technologies
+- 🔐 REST APIs & Authentication
 
-**My Mission:**
+**🎯 My Goal**
 
-Build scalable applications, automate workflows and continuously grow as a software engineer.
+To become a versatile software engineer capable of building intelligent, scalable and production-ready applications.
 
-> Learn continuously. Build intelligently. Deploy confidently.
+> "Consistency creates expertise. Innovation creates impact."
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media2.giphy.com/media/HqWU6NTLNLzg2Qf5rH/giphy.gif" width="200" alt="Developer Animation"/>
+<img width="220"
+src="https://media2.giphy.com/media/HqWU6NTLNLzg2Qf5rH/giphy.gif"
+alt="Coding Animation"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/BUILDING-REAL_WORLD_SOLUTIONS-00D9FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-0891B2?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-FULL_STACK-7C3AED?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -83,190 +103,202 @@ Build scalable applications, automate workflows and continuously grow as a softw
 
 ---
 
-## 🚀 02. CORE EXPERTISE
+<!-- EXPERTISE -->
+
+<h2 align="center">◈ WHAT I DO ◈</h2>
+
+<div align="center">
 
 <table>
 <tr>
-<td width="33%" align="center">
 
-### 💻
+<td align="center" width="33%">
 
-**FULL STACK DEVELOPMENT**
+<img width="65" src="https://skillicons.dev/icons?i=react"/>
 
-MERN Stack
+### FULL STACK
 
-React • Node.js • Express • MongoDB
+Building modern web applications with MERN Stack.
 
-</td>
-
-<td width="33%" align="center">
-
-### 📱
-
-**ANDROID DEVELOPMENT**
-
-Mobile Applications
-
-React Native • Java • Kotlin
+`React` `Node.js` `Express` `MongoDB`
 
 </td>
 
-<td width="33%" align="center">
+<td align="center" width="33%">
 
-### ☁️
+<img width="65" src="https://skillicons.dev/icons?i=reactnative"/>
 
-**DEVOPS ENGINEERING**
+### MOBILE DEVELOPMENT
 
-Cloud & Infrastructure
+Exploring cross-platform mobile application development.
 
-Linux • Docker • AWS • CI/CD
+`React Native` `Android`
 
 </td>
+
+<td align="center" width="33%">
+
+<img width="65" src="https://skillicons.dev/icons?i=docker"/>
+
+### CLOUD & DEVOPS
+
+Learning infrastructure, deployment and automation.
+
+`Linux` `Docker` `AWS` `CI/CD`
+
+</td>
+
 </tr>
 </table>
 
----
-
-## 🛠️ 03. MY TECH ARSENAL
-
-<table>
-<tr>
-<td width="25%" valign="top">
-
-### 🎨 Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&perline=4&theme=dark"/>
-
-</td>
-
-<td width="25%" valign="top">
-
-### ⚙️ Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,python&perline=4&theme=dark"/>
-
-</td>
-
-<td width="25%" valign="top">
-
-### 📱 Mobile
-
-<img src="https://skillicons.dev/icons?i=android,kotlin,java,react&perline=4&theme=dark"/>
-
-</td>
-
-<td width="25%" valign="top">
-
-### 🗄️ Database
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql&perline=3&theme=dark"/>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-### ☁️ DevOps & Cloud
-
-<img src="https://skillicons.dev/icons?i=linux,docker,aws,bash,githubactions&perline=5&theme=dark"/>
-
-</td>
-
-<td colspan="2" valign="top">
-
-### 🔧 Tools & Workflow
-
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,git,github&perline=5&theme=dark"/>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## 🏆 04. FEATURED PROJECTS
+<!-- TECH STACK -->
+
+<h2 align="center">◈ MY TECHNOLOGY STACK ◈</h2>
+
+<div align="center">
+
+### 🎨 FRONTEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap&theme=dark"/>
+
+<br/><br/>
+
+### ⚙️ BACKEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,java&theme=dark"/>
+
+<br/><br/>
+
+### 🗄️ DATABASE & STORAGE
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql&theme=dark"/>
+
+<br/><br/>
+
+### 📱 MOBILE DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=react,android,kotlin,java&theme=dark"/>
+
+<br/><br/>
+
+### ☁️ CLOUD & DEVOPS
+
+<img src="https://skillicons.dev/icons?i=linux,docker,aws,bash,githubactions,vercel&theme=dark"/>
+
+<br/><br/>
+
+### 🔧 TOOLS & DEVELOPMENT WORKFLOW
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,postman,figma&theme=dark"/>
+
+</div>
+
+---
+
+<!-- PROJECTS -->
+
+<h2 align="center">◈ FEATURED PROJECTS ◈</h2>
+
+<div align="center">
+
+### Building Real-World Digital Solutions 🚀
+
+</div>
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-### 🩸 Blood Bank Management System
+<h3>🩸 Blood Bank Management</h3>
 
-A complete platform for blood donation and blood bank management.
+A digital platform designed to simplify blood donation and donor management.
 
-**Features:**
-- Donor Management
+**Key Features**
+
+- Donor Registration
 - Blood Group Management
 - Donation Records
 - Admin Dashboard
 
-`MERN Stack` `MongoDB` `REST API`
+`React` `Node.js` `MongoDB` `Express`
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🏥 Pathology Management System
+<h3>🏥 Pathology Management</h3>
 
-A web-based pathology management application.
+A complete pathology management platform for handling patients, tests and reports.
 
-**Features:**
+**Key Features**
+
 - Patient Management
 - Test Management
 - Report Management
 - Admin Dashboard
 
-`React` `Node.js` `Express` `MongoDB`
+`MERN Stack` `Tailwind CSS` `REST API`
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
-### 🎓 College ERP Management System
+<h3>🎓 College ERP System</h3>
 
-A centralized college management platform.
+A centralized college management system for managing academic and administrative operations.
 
-**Features:**
+**Key Features**
+
 - Admission Management
 - Faculty Management
 - Hostel & Library
 - Fee & Accounts
 - Excel Upload
 
-`MERN Stack` `Tailwind CSS`
+`React` `Node.js` `MongoDB`
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🚪 AI-Based Gate Entry QR System
+<h3>🚪 AI Gate Entry QR System</h3>
 
-A smart QR-based entry management platform.
+A smart QR-based entry management platform with verification and face recognition integration.
 
-**Features:**
+**Key Features**
+
 - QR Code Generation
 - OTP Verification
 - Face Recognition Integration
-- Entry Management
+- Entry Tracking
 
-`MERN Stack` `QR Code` `AI`
+`MERN Stack` `QR Code` `AI Integration`
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
-### 🍽️ Food Coupon QR System
+<h3>🍽️ Food Coupon QR System</h3>
 
-A digital food coupon management platform.
+A digital food coupon solution for student verification and vendor scanning.
 
-**Features:**
+**Key Features**
+
 - Digital QR Coupons
-- Vendor Scanner
+- Vendor QR Scanner
 - Three-Scan Restriction
 - Student Verification
 
@@ -276,145 +308,161 @@ A digital food coupon management platform.
 
 <td width="50%" valign="top">
 
-### 💼 Job Portal Application
+<h3>💼 Job Portal Application</h3>
 
-A recruitment platform connecting candidates and recruiters.
+A recruitment platform connecting job seekers with recruiters.
 
-**Features:**
+**Key Features**
+
 - Job Search
-- Applications
+- Job Applications
 - Admin Dashboard
 - Interview Scheduling
 
 `React` `Node.js` `MongoDB` `JWT`
 
 </td>
+
 </tr>
 </table>
 
 <div align="center">
 
 <a href="https://github.com/Nihal-75?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=050816"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=050816"/>
 </a>
 
 </div>
 
 ---
 
-## 📊 05. GITHUB PERFORMANCE
+<!-- GITHUB ANALYTICS -->
+
+<h2 align="center">◈ GITHUB ANALYTICS ◈</h2>
 
 <div align="center">
 
-### ⚡ GitHub Statistics
+### 📊 My GitHub Statistics
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Nihal-75&show_icons=true&theme=transparent&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&bg_color=050816" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nihal-75&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C3AED&text_color=FFFFFF&rank_icon=github"/>
 
-<br/><br/>
-
-### 💻 Most Used Languages
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75&layout=compact&theme=transparent&hide_border=true&title_color=00D9FF&text_color=FFFFFF&bg_color=050816" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nihal-75&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF"/>
 
 <br/><br/>
 
 ### 🔥 Contribution Streak
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=Nihal-75&theme=transparent&hide_border=true&background=050816&ring=00D9FF&fire=7C3AED&currStreakLabel=00D9FF&sideLabels=FFFFFF&currStreakNum=FFFFFF" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com/?user=Nihal-75&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF"/>
 
 </div>
 
 ---
 
-## 📈 06. CONTRIBUTION ACTIVITY
+<!-- CONTRIBUTION GRAPH -->
+
+<h2 align="center">◈ CONTRIBUTION ACTIVITY ◈</h2>
 
 <div align="center">
 
-### My GitHub Contribution Graph
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75&bg_color=050816&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Nihal%20Pandey%20Contribution%20Activity" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nihal-75&bg_color=0D1117&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=Nihal%20Pandey%20Contribution%20Graph"/>
 
 <br/><br/>
 
-### Contribution Calendar
-
-<img width="100%" src="https://ghchart.rshah.org/00D9FF/Nihal-75" alt="GitHub Contribution Calendar"/>
+<img width="100%" src="https://ghchart.rshah.org/00E5FF/Nihal-75" alt="Contribution Calendar"/>
 
 </div>
 
 ---
 
-## 🎯 07. CURRENT LEARNING JOURNEY
+<!-- LEARNING -->
 
-| Technology | Learning Focus |
-|:---|:---|
-| React & Next.js | Advanced Frontend |
-| Node.js | Scalable Backend |
-| Docker | Containerization |
-| AWS | Cloud Computing |
-| Linux | System Administration |
-| CI/CD | Deployment Automation |
-| React Native | Android Development |
-| AI Integration | Intelligent Applications |
-
----
-
-## 💡 08. MY DEVELOPER PHILOSOPHY
+<h2 align="center">◈ CURRENT LEARNING JOURNEY ◈</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-THINK-050816?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/02-DESIGN-102A43?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/03-DEVELOP-164E63?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/04-TEST-4338CA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/05-DEPLOY-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/06-SCALE-00D9FF?style=for-the-badge"/>
+| Technology | Focus Area | Status |
+|:---|:---|:---:|
+| React.js | Advanced Frontend | 🚀 |
+| Next.js | Modern Web Development | 📚 |
+| Node.js | Scalable Backend | 🚀 |
+| React Native | Mobile Applications | 📚 |
+| Docker | Containerization | 📚 |
+| AWS | Cloud Computing | 📚 |
+| Linux | System Administration | 📚 |
+| CI/CD | Deployment Automation | 📚 |
+| AI Integration | Intelligent Applications | 🚀 |
+
+</div>
+
+---
+
+<!-- DEVELOPER PHILOSOPHY -->
+
+<h2 align="center">◈ MY DEVELOPMENT PHILOSOPHY ◈</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-THINK-0D1117?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/02-DESIGN-0D1117?style=for-the-badge&labelColor=172554"/>
+<img src="https://img.shields.io/badge/03-CODE-0D1117?style=for-the-badge&labelColor=164E63"/>
+<img src="https://img.shields.io/badge/04-TEST-0D1117?style=for-the-badge&labelColor=4338CA"/>
+<img src="https://img.shields.io/badge/05-DEPLOY-0D1117?style=for-the-badge&labelColor=6D28D9"/>
+<img src="https://img.shields.io/badge/06-INNOVATE-0D1117?style=for-the-badge&labelColor=0891B2"/>
 
 <br/><br/>
 
-### "Great software is built with creativity, consistency and engineering."
+### "Don't just write code. Build something that makes a difference."
+
+<br/>
+
+<img width="65%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Think+Big.+Start+Small.;Keep+Learning.+Keep+Building.;Turn+Ideas+Into+Reality."/>
 
 </div>
 
 ---
 
-## 🤝 09. LET'S CONNECT
+<!-- CONNECT -->
+
+<h2 align="center">◈ LET'S CONNECT ◈</h2>
 
 <div align="center">
 
-### Have an idea? Let's build something extraordinary.
+### Have an interesting project or opportunity?
+
+### Let's create something amazing together! 🤝
+
+<br/>
 
 <a href="mailto:nihalpandey636@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL_ME-00D9FF?style=for-the-badge&logo=gmail&logoColor=050816"/>
+<img src="https://img.shields.io/badge/GMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Nihal-75">
-<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=050816"/>
+<img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://portfolio-developer-sage.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit_Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <a href="https://portfolio-developer-sage.vercel.app/MERN_STACK%20RESUME.pdf">
-<img src="https://img.shields.io/badge/VIEW_MY_RESUME-161B22?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/MY_RESUME-VIEW_CV-0891B2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Nihal-75&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
+### ⚡ CODE • CREATE • BUILD • DEPLOY • INNOVATE
 
-<br/><br/>
-
-### ⚡ CODE • BUILD • DEPLOY • SCALE • INNOVATE
-
-**Thanks for visiting my GitHub profile!**
+**Thank You For Visiting My GitHub Profile! ❤️**
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:050816&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:312E81,50:164E63,100:020617&section=footer"/>
 
 </div>
-isko thoda achhe se design kar do lage ki ha ye github profile hai 
+
+<!-- =====================================================
+     END | NIHAl PANDEY PREMIUM GITHUB PROFILE
+===================================================== -->
